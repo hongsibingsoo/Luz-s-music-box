@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Music Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .container {
+            position: relative;
+            max-width: 800px; /* 화면 최대 폭 */
+            width: 90vw; /* 모바일에서 폭 90% */
+            margin: auto;
+        }
+        .background {
+            width: 100%;
+        }
+        .album {
+            position: absolute;
+            width: 15vw; /* 모바일에서도 비율 유지 */
+            max-width: 120px;
+            cursor: pointer;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .album:hover {
+            transform: scale(1.05); /* 모바일에서 과하게 커지지 않게 조정 */
+        }
+
+        /* 앨범 위치 (비율 기준, 모바일 대응) */
+        .album1 { top: 60%; left: 12%; }
+        .album2 { top: 45%; left: 15%; }
+        .album3 { top: 60%; left: 75%; }
+        .album4 { top: 45%; left: 68%; }
+        .album5 { top: 28%; left: 42%; }
+
+        @media (max-width: 480px) {
+            .album { width: 25vw; } /* 작은 화면에서는 앨범 조금 더 크게 */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="me.jpg" class="background">
+
+    <a href="https://youtu.be/PaSON7HvFao?si=PaGil-tlYpOMVhPb" target="_blank">
+        <img src="album1.jpg" class="album album1">
+    </a>
+    <a href="https://youtu.be/riCP9x31Kuk?si=6EuCvlkYVfiRav7K" target="_blank">
+        <img src="album2.jpg" class="album album2">
+    </a>
+    <a href="https://youtu.be/PGADim6UzHE?si=neqcU07dthL5uX8F" target="_blank">
+        <img src="album3.jpg" class="album album3">
+    </a>
+    <a href="https://youtu.be/CzmiPn1BJms?si=sJlP6u0z6DRu41M1" target="_blank">
+        <img src="album4.jpg" class="album album4">
+    </a>
+    <a href="https://youtu.be/em0MknB6wFo?si=WXWTsxdQhVfbOVQA" target="_blank">
+        <img src="album5.jpg" class="album album5">
+    </a>
+</div>
+
+</body>
+</html>
